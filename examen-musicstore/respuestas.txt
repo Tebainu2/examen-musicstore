@@ -1,0 +1,8 @@
+﻿RESPUESTAS:
+
+A) El simbolo - que aparece delante de los atributos hace referencia a que son atributos privados, y el simbolo + que aparece delante de los metodos hace referencia a que son metodos publicos.
+
+B) El dato disponible es un tipo de dato booleano, eso quiere decir que es puede tener valores de verdadero o falso, y se utiliza para indicar si un producto esta disponible o no.
+
+C) El metodo toString() es un metodo que se utiliza para representar un objeto en forma de cadena de texto, es decir, para mostrar la informacion del objeto de una manera legible para el usuario.
+
